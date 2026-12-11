@@ -61,13 +61,6 @@ docs/test_cases.md       manual test cases
 docs/bug_report_template.md   bug report format and one worked example
 ```
 
-## Status
-
-- _(Delete any line you did not do.)_
-- Ran the suite on: _(date, Python version)_. Result: _(paste the last line of pytest)_.
-- Manual test cases executed on both builds: _(how many of 16, and 5 added by me)_.
-- Bug reports I wrote from manual testing: _(number)_.
-- My own automated tests (`tests/test_your_tests.py`): _(number written)_.
 
 ## Limits
 
