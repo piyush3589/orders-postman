@@ -67,4 +67,4 @@ docs/bug_report_template.md   bug report format and one worked example
 - The app is small and fake. Real products have more states, browsers and data.
 - Playwright tests run in Chromium only.
 - No CI yet (GitHub Actions would be the next step).
-- AI helped build the app and the first tests. Running the manual test cases, the bug reports and the tests in `test_your_tests.py` are my own work.
+
